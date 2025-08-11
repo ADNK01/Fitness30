@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Nutrition Guide - Fitness30 Rwanda</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f97316 0%, #3b82f6 50%, #10b981 100%);
+        }
+        .section-header {
+            background: linear-gradient(90deg, #f97316, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .nutrient-card {
+            transition: transform 0.3s ease;
+        }
+        .nutrient-card:hover {
+            transform: translateY(-5px);
+        }
+        @media print {
+            body { font-size: 12px; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Cover Page -->
+    <div class="min-h-screen gradient-bg flex items-center justify-center text-white">
+        <div class="text-center px-8">
+            <!-- Logo Space -->
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-dumbbell text-4xl text-white"></i>
+                </div>
+                <p class="text-sm opacity-75">https://i.imgur.com/apxOQ9O.png</p>
+            </div>
+            
+            <h1 class="text-6xl font-bold mb-4">COMPLETE</h1>
+            <h2 class="text-4xl font-light mb-8">NUTRITION GUIDE</h2>
+            <div class="w-24 h-1 bg-white mx-auto mb-8"></div>
+            <p class="text-xl mb-4">Fitness30 Training Program</p>
+            <p class="text-lg opacity-90">Tailored for Rwanda</p>
+            <p class="text-sm mt-8 opacity-75">Your Digital Nutrition Companion</p>
+        </div>
+    </div>
+
+    <!-- Table of Contents -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 section-header">Table of Contents</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                    <div class="flex items-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-play text-orange-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Introduction to Sports Nutrition</h3>
+                            <p class="text-sm text-gray-600">Foundation principles</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                        <i class="fas fa-atom text-blue-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Macro & Micronutrients</h3>
+                            <p class="text-sm text-gray-600">Essential building blocks</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-calculator text-green-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Caloric Needs Calculator</h3>
+                            <p class="text-sm text-gray-600">Personalized requirements</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-calendar-alt text-orange-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Meal Planning Strategies</h3>
+                            <p class="text-sm text-gray-600">Systematic approach</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                        <i class="fas fa-map-marker-alt text-blue-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Rwandan Foods Guide</h3>
+                            <p class="text-sm text-gray-600">Local nutrition sources</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-tint text-green-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Hydration & Supplements</h3>
+                            <p class="text-sm text-gray-600">Optimal performance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex items-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-utensils text-orange-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Sample Meal Plans</h3>
+                            <p class="text-sm text-gray-600">Goal-specific nutrition</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                        <i class="fas fa-cookie-bite text-blue-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Rwandan Recipes</h3>
+                            <p class="text-sm text-gray-600">Healthy local dishes</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-lightbulb text-green-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Practical Tips</h3>
+                            <p class="text-sm text-gray-600">Expert recommendations</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-table text-orange-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">Reference Tables</h3>
+                            <p class="text-sm text-gray-600">Quick nutrition facts</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                        <i class="fas fa-question-circle text-blue-500 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold">FAQ Section</h3>
+                            <p class="text-sm text-gray-600">Common questions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Introduction Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-8 section-header">Introduction to Sports Nutrition</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center p-6 bg-orange-50 rounded-lg card-shadow">
+                    <i class="fas fa-fire text-4xl text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Energy</h3>
+                    <p class="text-gray-600">Fuel your workouts and daily activities with proper nutrition</p>
+                </div>
+                <div class="text-center p-6 bg-blue-50 rounded-lg card-shadow">
+                    <i class="fas fa-cogs text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Recovery</h3>
+                    <p class="text-gray-600">Support muscle repair and adaptation after training</p>
+                </div>
+                <div class="text-center p-6 bg-green-50 rounded-lg card-shadow">
+                    <i class="fas fa-chart-line text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Performance</h3>
+                    <p class="text-gray-600">Maximize your fitness potential through strategic eating</p>
+                </div>
+            </div>
+
+            <div class="prose max-w-none">
+                <h3 class="text-2xl font-semibold mb-4 text-gray-800">Why Nutrition Matters for Fitness</h3>
+                <p class="mb-6 text-gray-700">
+                    Nutrition is the foundation of any successful fitness program. In Rwanda, we have access to incredible natural foods that can fuel our fitness journey. This guide will help you understand how to leverage local ingredients and traditional foods to achieve your fitness goals while respecting our cultural food preferences.
+                </p>
+                
+                <h3 class="text-2xl font-semibold mb-4 text-gray-800">The Rwandan Advantage</h3>
+                <div class="bg-green-50 p-6 rounded-lg mb-6">
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Rich volcanic soil produces nutrient-dense crops</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Year-round availability of fresh fruits and vegetables</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Traditional foods naturally support active lifestyles</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Affordable, accessible protein sources</li>
+                    </ul>
+                </div>
+
+                <h3 class="text-2xl font-semibold mb-4 text-gray-800">Your Nutrition Journey</h3>
+                <p class="text-gray-700">
+                    This guide is designed specifically for participants in the Fitness30 program. Whether you're looking to lose weight, build muscle, or improve your overall health, the principles and meal plans in this guide will support your goals using foods readily available in Rwanda.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Macronutrients Section -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Essential Macronutrients</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-8 rounded-lg card-shadow nutrient-card">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-bread-slice text-5xl text-orange-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-orange-500">Carbohydrates</h3>
+                        <p class="text-gray-600">45-65% of total calories</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold mb-2">Primary Function:</h4>
+                            <p class="text-sm text-gray-600">Energy source for workouts and brain function</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Rwandan Sources:</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Sweet potatoes (Ibirayi)</li>
+                                <li>• Cassava (Imyumbati)</li>
+                                <li>• Bananas (Amatooke)</li>
+                                <li>• Rice (Umuceri)</li>
+                                <li>• Sorghum (Amasaka)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Best Timing:</h4>
+                            <p class="text-sm text-gray-600">Before and after workouts for energy and recovery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg card-shadow nutrient-card">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-egg text-5xl text-blue-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-blue-500">Proteins</h3>
+                        <p class="text-gray-600">20-35% of total calories</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold mb-2">Primary Function:</h4>
+                            <p class="text-sm text-gray-600">Muscle building, repair, and maintenance</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Rwandan Sources:</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Beans (Ibinyebwa)</li>
+                                <li>• Fish (Amafi)</li>
+                                <li>• Chicken (Inkoko)</li>
+                                <li>• Eggs (Amagi)</li>
+                                <li>• Groundnuts (Ubunyobwa)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Best Timing:</h4>
+                            <p class="text-sm text-gray-600">Throughout the day, especially post-workout</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg card-shadow nutrient-card">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-seedling text-5xl text-green-500 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-green-500">Fats</h3>
+                        <p class="text-gray-600">20-35% of total calories</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold mb-2">Primary Function:</h4>
+                            <p class="text-sm text-gray-600">Hormone production, vitamin absorption, energy</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Rwandan Sources:</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Avocados (Avoka)</li>
+                                <li>• Nuts (Ibishoka)</li>
+                                <li>• Seeds (Imbuto)</li>
+                                <li>• Olive oil (Amavuta y'umuzeyituni)</li>
+                                <li>• Fish oils</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold mb-2">Best Timing:</h4>
+                            <p class="text-sm text-gray-600">Throughout the day, moderate portions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Micronutrients -->
+            <div class="bg-white p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-bold mb-6 text-center section-header">Essential Micronutrients</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <i class="fas fa-bone text-3xl text-orange-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Calcium</h4>
+                        <p class="text-sm text-gray-600">Milk, leafy greens, sesame seeds</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-tint text-3xl text-red-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Iron</h4>
+                        <p class="text-sm text-gray-600">Red meat, beans, spinach</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-sun text-3xl text-yellow-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Vitamin D</h4>
+                        <p class="text-sm text-gray-600">Sunlight, fish, fortified foods</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-shield-alt text-3xl text-green-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Vitamin C</h4>
+                        <p class="text-sm text-gray-600">Citrus fruits, tomatoes, peppers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Caloric Needs Calculator -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-8 section-header">Caloric Needs Calculator</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Calculate Your Daily Needs</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-blue-50 p-6 rounded-lg">
+                            <h4 class="font-semibold mb-4">Step 1: Calculate BMR (Basal Metabolic Rate)</h4>
+                            <div class="space-y-2 text-sm">
+                                <p><strong>Men:</strong> BMR = 88.362 + (13.397 × weight in kg) + (4.799 × height in cm) - (5.677 × age)</p>
+                                <p><strong>Women:</strong> BMR = 447.593 + (9.247 × weight in kg) + (3.098 × height in cm) - (4.330 × age)</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-green-50 p-6 rounded-lg">
+                            <h4 class="font-semibold mb-4">Step 2: Apply Activity Factor</h4>
+                            <div class="space-y-2 text-sm">
+                                <p><strong>Sedentary:</strong> BMR × 1.2</p>
+                                <p><strong>Light Activity:</strong> BMR × 1.375</p>
+                                <p><strong>Moderate Activity:</strong> BMR × 1.55</p>
+                                <p><strong>Very Active:</strong> BMR × 1.725</p>
+                                <p><strong>Extremely Active:</strong> BMR × 1.9</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-lg">
+                            <h4 class="font-semibold mb-4">Step 3: Adjust for Goals</h4>
+                            <div class="space-y-2 text-sm">
+                                <p><strong>Weight Loss:</strong> Subtract 300-500 calories</p>
+                                <p><strong>Maintenance:</strong> Use calculated amount</p>
+                                <p><strong>Weight Gain:</strong> Add 300-500 calories</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Sample Calculations</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-white border-2 border-blue-200 p-6 rounded-lg">
+                            <h4 class="font-semibold text-blue-600 mb-3">Example 1: Active Male</h4>
+                            <div class="text-sm space-y-1">
+                                <p>Age: 25, Weight: 70kg, Height: 175cm</p>
+                                <p>BMR: 88.362 + (13.397 × 70) + (4.799 × 175) - (5.677 × 25) = 1,696 calories</p>
+                                <p>Active lifestyle: 1,696 × 1.725 = 2,925 calories/day</p>
+                                <p><strong>For weight loss: 2,425-2,625 calories/day</strong></p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border-2 border-green-200 p-6 rounded-lg">
+                            <h4 class="font-semibold text-green-600 mb-3">Example 2: Moderately Active Female</h4>
+                            <div class="text-sm space-y-1">
+                                <p>Age: 30, Weight: 60kg, Height: 165cm</p>
+                                <p>BMR: 447.593 + (9.247 × 60) + (3.098 × 165) - (4.330 × 30) = 1,402 calories</p>
+                                <p>Moderate activity: 1,402 × 1.55 = 2,173 calories/day</p>
+                                <p><strong>For maintenance: 2,173 calories/day</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-gray-50 rounded-lg">
+                        <h4 class="font-semibold mb-3">Macronutrient Distribution</h4>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span>Carbohydrates (50%):</span>
+                                <span class="font-semibold">4 calories per gram</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Protein (25%):</span>
+                                <span class="font-semibold">4 calories per gram</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Fats (25%):</span>
+                                <span class="font-semibold">9 calories per gram</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Meal Planning Section -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Meal Planning Strategies</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">The Plate Method</h3>
+                    <div class="bg-white p-8 rounded-lg card-shadow">
+                        <div class="relative w-64 h-64 mx-auto mb-6">
+                            <div class="w-64 h-64 rounded-full border-4 border-gray-300 relative overflow-hidden">
+                                <div class="absolute top-0 left-0 w-32 h-32 bg-green-200 rounded-br-full flex items-center justify-center">
+                                    <span class="text-xs font-semibold text-green-800 transform -rotate-45">Vegetables</span>
+                                </div>
+                                <div class="absolute top-0 right-0 w-32 h-32 bg-orange-200 rounded-bl-full flex items-center justify-center">
+                                    <span class="text-xs font-semibold text-orange-800 transform rotate-45">Carbs</span>
+                                </div>
+                                <div class="absolute bottom-0 left-0 w-32 h-32 bg-blue-200 rounded-tr-full flex items-center justify-center">
+                                    <span class="text-xs font-semibold text-blue-800 transform rotate-45">Protein</span>
+                                </div>
+                                <div class="absolute bottom-0 right-0 w-32 h-32 bg-yellow-200 rounded-tl-full flex items-center justify-center">
+                                    <span class="text-xs font-semibold text-yellow-800 transform -rotate-45">Fats</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-green-200 rounded mr-3"></div>
+                                <span><strong>1/2 Plate:</strong> Vegetables & Fruits</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-orange-200 rounded mr-3"></div>
+                                <span><strong>1/4 Plate:</strong> Whole Grains/Starches</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-blue-200 rounded mr-3"></div>
+                                <span><strong>1/4 Plate:</strong> Lean Protein</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-yellow-200 rounded mr-3"></div>
+                                <span><strong>Small Amount:</strong> Healthy Fats</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Meal Timing Strategy</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-sun text-yellow-500 text-2xl mr-4"></i>
+                                <h4 class="font-semibold">Breakfast (7-8 AM)</h4>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">Break the overnight fast, fuel your day</p>
+                            <p class="text-xs text-gray-500">25-30% of daily calories</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-apple-alt text-green-500 text-2xl mr-4"></i>
+                                <h4 class="font-semibold">Mid-Morning Snack (10 AM)</h4>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">Maintain energy levels</p>
+                            <p class="text-xs text-gray-500">5-10% of daily calories</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-sun text-orange-500 text-2xl mr-4"></i>
+                                <h4 class="font-semibold">Lunch (12-1 PM)</h4>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">Refuel for afternoon activities</p>
+                            <p class="text-xs text-gray-500">25-30% of daily calories</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-cookie-bite text-blue-500 text-2xl mr-4"></i>
+                                <h4 class="font-semibold">Afternoon Snack (3-4 PM)</h4>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">Pre-workout fuel or energy boost</p>
+                            <p class="text-xs text-gray-500">5-10% of daily calories</p>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-lg card-shadow">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-moon text-purple-500 text-2xl mr-4"></i>
+                                <h4 class="font-semibold">Dinner (6-7 PM)</h4>
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">Recovery and preparation for rest</p>
+                            <p class="text-xs text-gray-500">25-30% of daily calories</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weekly Planning Template -->
+            <div class="bg-white p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-semibold mb-6">Weekly Planning Template</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-gray-50">
+                                <th class="text-left p-3 font-semibold">Day</th>
+                                <th class="text-left p-3 font-semibold">Breakfast</th>
+                                <th class="text-left p-3 font-semibold">Lunch</th>
+                                <th class="text-left p-3 font-semibold">Dinner</th>
+                                <th class="text-left p-3 font-semibold">Snacks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Monday</td>
+                                <td class="p-3">Banana + Groundnut Butter</td>
+                                <td class="p-3">Rice + Fish + Vegetables</td>
+                                <td class="p-3">Sweet Potato + Chicken</td>
+                                <td class="p-3">Fruits + Nuts</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Tuesday</td>
+                                <td class="p-3">Porridge + Milk</td>
+                                <td class="p-3">Beans + Avocado + Ugali</td>
+                                <td class="p-3">Grilled Fish + Vegetables</td>
+                                <td class="p-3">Yogurt + Fruits</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Wednesday</td>
+                                <td class="p-3">Eggs + Sweet Potato</td>
+                                <td class="p-3">Chicken + Rice + Salad</td>
+                                <td class="p-3">Bean Stew + Cassava</td>
+                                <td class="p-3">Mixed Nuts</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Thursday</td>
+                                <td class="p-3">Fruit Salad + Nuts</td>
+                                <td class="p-3">Fish + Sweet Potato</td>
+                                <td class="p-3">Lentils + Vegetables</td>
+                                <td class="p-3">Banana + Groundnuts</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Friday</td>
+                                <td class="p-3">Porridge + Fruits</td>
+                                <td class="p-3">Beef + Rice + Vegetables</td>
+                                <td class="p-3">Chicken + Sweet Potato</td>
+                                <td class="p-3">Avocado + Bread</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rwandan Foods Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Recommended Foods Available in Rwanda</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div class="bg-green-50 p-6 rounded-lg card-shadow">
+                    <i class="fas fa-seedling text-3xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4 text-green-700">Staple Grains</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-green-400 mr-2"></i>Rice (Umuceri)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-green-400 mr-2"></i>Sorghum (Amasaka)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-green-400 mr-2"></i>Maize (Ibigori)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-green-400 mr-2"></i>Millet (Uburo)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-green-400 mr-2"></i>Wheat (Ingano)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-orange-50 p-6 rounded-lg card-shadow">
+                    <i class="fas fa-carrot text-3xl text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4 text-orange-700">Root Vegetables</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-orange-400 mr-2"></i>Sweet Potatoes (Ibirayi)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-orange-400 mr-2"></i>Cassava (Imyumbati)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-orange-400 mr-2"></i>Irish Potatoes (Ikirayi)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-orange-400 mr-2"></i>Yams (Igikeri)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-orange-400 mr-2"></i>Taro (Amatonga)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-lg card-shadow">
+                    <i class="fas fa-fish text-3xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4 text-blue-700">Protein Sources</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-blue-400 mr-2"></i>Beans (Ibinyebwa)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-blue-400 mr-2"></i>Fish (Amafi)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-blue-400 mr-2"></i>Chicken (Inkoko)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-blue-400 mr-2"></i>Eggs (Amagi)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-blue-400 mr-2"></i>Groundnuts (Ubunyobwa)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-purple-50 p-6 rounded-lg card-shadow">
+                    <i class="fas fa-apple-alt text-3xl text-purple-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700">Fruits & Vegetables</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-purple-400 mr-2"></i>Bananas (Amatooke)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-purple-400 mr-2"></i>Avocados (Avoka)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-purple-400 mr-2"></i>Tomatoes (Inyanya)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-purple-400 mr-2"></i>Spinach (Amayobera)</li>
+                        <li class="flex items-center"><i class="fas fa-circle text-xs text-purple-400 mr-2"></i>Mangoes (Amashaza)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Seasonal Availability Chart -->
+            <div class="bg-gray-50 p-8 rounded-lg card-shadow mb-12">
+                <h3 class="text-2xl font-semibold mb-6 text-center">Seasonal Food Availability</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-white">
+                                <th class="text-left p-3 font-semibold">Food</th>
+                                <th class="text-center p-3 font-semibold">Jan-Mar</th>
+                                <th class="text-center p-3 font-semibold">Apr-Jun</th>
+                                <th class="text-center p-3 font-semibold">Jul-Sep</th>
+                                <th class="text-center p-3 font-semibold">Oct-Dec</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Mangoes</td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-yellow-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-red-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-red-500"></i></td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Avocados</td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-yellow-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-yellow-500"></i></td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Sweet Potatoes</td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Beans</td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-yellow-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                                <td class="text-center p-3"><i class="fas fa-circle text-green-500"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="mt-4 flex justify-center space-x-6 text-sm">
+                        <div class="flex items-center">
+                            <i class="fas fa-circle text-green-500 mr-2"></i>
+                            <span>Peak Season</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-circle text-yellow-500 mr-2"></i>
+                            <span>Available</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-circle text-red-500 mr-2"></i>
+                            <span>Limited</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Budget-Friendly Options -->
+            <div class="bg-white p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-semibold mb-6 section-header">Budget-Friendly Nutrition Options</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="border-l-4 border-green-500 pl-6">
+                        <h4 class="font-semibold text-green-700 mb-3">Under 5,000 RWF/day</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li>• Sweet potato + beans</li>
+                            <li>• Porridge with groundnuts</li>
+                            <li>• Cassava + fish (small)</li>
+                            <li>• Banana + boiled eggs</li>
+                            <li>• Rice + vegetables</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-4 border-blue-500 pl-6">
+                        <h4 class="font-semibold text-blue-700 mb-3">5,00à-10,000 RWF/day</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li>• Chicken + rice + vegetables</li>
+                            <li>• Fish + sweet potato</li>
+                            <li>• Beef (small) + beans</li>
+                            <li>• Eggs + avocado + bread</li>
+                            <li>• Milk + fruits + nuts</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-4 border-orange-500 pl-6">
+                        <h4 class="font-semibold text-orange-700 mb-3">10,000+ RWF/day</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li>• Varied protein sources</li>
+                            <li>• Fresh fruits daily</li>
+                            <li>• Quality supplements</li>
+                            <li>• Organic options</li>
+                            <li>• Specialty items</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hydration and Supplements -->
+    <div class="bg-blue-50 py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Hydration & Supplementation</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-12">
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center">
+                        <i class="fas fa-tint text-blue-500 mr-3"></i>
+                        Hydration Guidelines
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2">Daily Water Needs</h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• <strong>Men:</strong> 3.7 liters (15 cups) total fluids</li>
+                                <li>• <strong>Women:</strong> 2.7 liters (11 cups) total fluids</li>
+                                <li>• <strong>Active individuals:</strong> Add 500-750ml per hour of exercise</li>
+                                <li>• <strong>Hot climate:</strong> Increase by 10-15%</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2">Hydration Schedule</h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• <strong>Wake up:</strong> 500ml (2 glasses)</li>
+                                <li>• <strong>Pre-workout:</strong> 250ml (30 min before)</li>
+                                <li>• <strong>During workout:</strong> 150-250ml every 15-20 min</li>
+                                <li>• <strong>Post-workout:</strong> 150% of fluid lost</li>
+                                <li>• <strong>Throughout day:</strong> Sip regularly</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2">Natural Hydration Options</h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Coconut water (natural electrolytes)</li>
+                                <li>• Watermelon juice</li>
+                                <li>• Cucumber water</li>
+                                <li>• Herbal teas (cool or warm)</li>
+                                <li>• Fresh fruit juices (diluted)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center">
+                        <i class="fas fa-pills text-green-500 mr-3"></i>
+                        Smart Supplementation
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2 text-green-700">Essential Supplements</h4>
+                            <ul class="space-y-2 text-sm">
+                                <li class="flex items-start">
+                                    <i class="fas fa-sun text-yellow-500 mt-1 mr-2"></i>
+                                    <div>
+                                        <strong>Vitamin D3:</strong> 1000-2000 IU daily
+                                        <p class="text-xs text-gray-600">Limited sun exposure compensation</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-fish text-blue-500 mt-1 mr-2"></i>
+                                    <div>
+                                        <strong>Omega-3:</strong> 1-2g daily
+                                        <p class="text-xs text-gray-600">If fish intake is limited</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-leaf text-green-500 mt-1 mr-2"></i>
+                                    <div>
+                                        <strong>Multivitamin:</strong> Once daily
+                                        <p class="text-xs text-gray-600">Insurance against deficiencies</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-orange-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2 text-orange-700">Performance Supplements</h4>
+                            <ul class="space-y-2 text-sm">
+                                <li class="flex items-start">
+                                    <i class="fas fa-bolt text-orange-500 mt-1 mr-2"></i>
+                                    <div>
+                                        <strong>Creatine Monohydrate:</strong> 5g daily
+                                        <p class="text-xs text-gray-600">Strength & power improvement</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-dumbbell text-blue-500 mt-1 mr-2"></i>
+                                    <div>
+                                        <strong>Whey Protein:</strong> 20-30g post-workout
+                                        <p class="text-xs text-gray-600">If whole food protein is insufficient</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2 text-red-700">Important Notes</h4>
+                            <ul class="space-y-1 text-sm text-red-700">
+                                <li>• Consult healthcare provider before starting</li>
+                                <li>• Focus on whole foods first</li>
+                                <li>• Quality over quantity</li>
+                                <li>• Monitor for adverse reactions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dehydration Warning Signs -->
+            <div class="bg-white p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-semibold mb-6 text-center">Warning Signs of Dehydration</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center p-4 bg-yellow-50 rounded-lg">
+                        <i class="fas fa-exclamation-triangle text-3xl text-yellow-500 mb-3"></i>
+                        <h4 class="font-semibold text-yellow-700 mb-2">Mild Dehydration</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• Thirst</li>
+                            <li>• Dark yellow urine</li>
+                            <li>• Mild fatigue</li>
+                            <li>• Dry mouth</li>
+                        </ul>
+                    </div>
+                    <div class="text-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-exclamation-circle text-3xl text-orange-500 mb-3"></i>
+                        <h4 class="font-semibold text-orange-700 mb-2">Moderate Dehydration</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• Headache</li>
+                            <li>• Dizziness</li>
+                            <li>• Decreased performance</li>
+                            <li>• Muscle cramps</li>
+                        </ul>
+                    </div>
+                    <div class="text-center p-4 bg-red-50 rounded-lg">
+                        <i class="fas fa-times-circle text-3xl text-red-500 mb-3"></i>
+                        <h4 class="font-semibold text-red-700 mb-2">Severe Dehydration</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>• Confusion</li>
+                            <li>• Rapid heartbeat</li>
+                            <li>• No urination</li>
+                            <li>• Seek medical help!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sample Meal Plans -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Sample Meal Plans</h2>
+            
+            <div class="space-y-12">
+                <!-- Weight Loss Plan -->
+                <div class="bg-red-50 p-8 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-semibold mb-6 text-red-700 flex items-center">
+                        <i class="fas fa-weight text-red-500 mr-3"></i>
+                        Weight Loss Plan (1,800 calories)
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-semibold mb-4">Daily Breakdown</h4>
+                            <div class="bg-white p-4 rounded-lg mb-4">
+                                <canvas id="weightLossChart" style="height: 300px;"></canvas>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span>Protein:</span>
+                                    <span class="font-semibold">135g (30%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Carbohydrates:</span>
+                                    <span class="font-semibold">180g (40%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Fats:</span>
+                                    <span class="font-semibold">60g (30%)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-4">Sample Day</h4>
+                            <div class="space-y-4">
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-600">Breakfast (400 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 2 eggs scrambled</li>
+                                        <li>• 1 medium sweet potato</li>
+                                        <li>• 1/2 avocado</li>
+                                        <li>• Spinach leaves</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-green-600">Lunch (500 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 120g grilled fish</li>
+                                        <li>• 1 cup brown rice</li>
+                                        <li>• Mixed vegetables</li>
+                                        <li>• Small side salad</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-blue-600">Dinner (450 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 100g lean chicken breast</li>
+                                        <li>• 1 cup bean stew</li>
+                                        <li>• Steamed vegetables</li>
+                                        <li>• Small portion cassava</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-600">Snacks (450 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 1 banana + 20g groundnuts</li>
+                                        <li>• Greek yogurt with berries</li>
+                                        <li>• Small apple + 10 almonds</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Muscle Gain Plan -->
+                <div class="bg-blue-50 p-8 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-semibold mb-6 text-blue-700 flex items-center">
+                        <i class="fas fa-dumbbell text-blue-500 mr-3"></i>
+                        Muscle Gain Plan (2,500 calories)
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-semibold mb-4">Daily Breakdown</h4>
+                            <div class="bg-white p-4 rounded-lg mb-4">
+                                <canvas id="muscleGainChart" style="height: 300px;"></canvas>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span>Protein:</span>
+                                    <span class="font-semibold">188g (30%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Carbohydrates:</span>
+                                    <span class="font-semibold">313g (50%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Fats:</span>
+                                    <span class="font-semibold">56g (20%)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-4">Sample Day</h4>
+                            <div class="space-y-4">
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-600">Breakfast (600 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 3 eggs + 2 egg whites</li>
+                                        <li>• 1 large sweet potato</li>
+                                        <li>• 1/2 avocado</li>
+                                        <li>• 1 glass milk</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-green-600">Lunch (700 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 150g chicken breast</li>
+                                        <li>• 1.5 cups rice</li>
+                                        <li>• Mixed vegetables</li>
+                                        <li>• 1 tbsp olive oil</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-blue-600">Dinner (650 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 120g fish fillet</li>
+                                        <li>• 1 cup bean stew</li>
+                                        <li>• Large portion vegetables</li>
+                                        <li>• 1 medium cassava</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-600">Snacks (550 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• Post-workout shake + banana</li>
+                                        <li>• 30g nuts + dried fruits</li>
+                                        <li>• Greek yogurt + honey</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maintenance Plan -->
+                <div class="bg-green-50 p-8 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-semibold mb-6 text-green-700 flex items-center">
+                        <i class="fas fa-balance-scale text-green-500 mr-3"></i>
+                        Maintenance Plan (2,200 calories)
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-semibold mb-4">Daily Breakdown</h4>
+                            <div class="bg-white p-4 rounded-lg mb-4">
+                                <canvas id="maintenanceChart" style="height: 300px;"></canvas>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span>Protein:</span>
+                                    <span class="font-semibold">165g (30%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Carbohydrates:</span>
+                                    <span class="font-semibold">248g (45%)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Fats:</span>
+                                    <span class="font-semibold">61g (25%)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold mb-4">Sample Day</h4>
+                            <div class="space-y-4">
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-600">Breakfast (500 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• Porridge with milk</li>
+                                        <li>• 1 banana</li>
+                                        <li>• 20g groundnut butter</li>
+                                        <li>• 1 boiled egg</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-green-600">Lunch (600 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 130g grilled chicken</li>
+                                        <li>• 1 cup rice</li>
+                                        <li>• Mixed vegetable stir-fry</li>
+                                        <li>• Small avocado</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-blue-600">Dinner (550 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• 100g fish</li>
+                                        <li>• Sweet potato</li>
+                                        <li>• Bean and vegetable stew</li>
+                                        <li>• Side salad</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-600">Snacks (550 cal)</h5>
+                                    <ul class="text-sm mt-2">
+                                        <li>• Mixed fruit salad</li>
+                                        <li>• Handful of nuts</li>
+                                        <li>• Yogurt with berries</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rwandan Recipes Section -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Healthy Rwandan Recipes</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Recipe 1 -->
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-utensils text-3xl text-orange-500 mr-4"></i>
+                        <div>
+                            <h3 class="text-xl font-bold">Power Porridge (Ubunyogote)</h3>
+                            <p class="text-sm text-gray-600">High-protein breakfast</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Ingredients:</h4>
+                        <ul class="space-y-1 text-sm">
+                            <li>• 1/2 cup sorghum flour</li>
+                            <li>• 2 tbsp groundnut powder</li>
+                            <li>• 1 banana (mashed)</li>
+                            <li>• 1 cup milk</li>
+                            <li>• 1 tsp honey</li>
+                            <li>• Pinch of cinnamon</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Instructions:</h4>
+                        <ol class="space-y-1 text-sm list-decimal list-inside">
+                            <li>Mix sorghum flour with little water to make paste</li>
+                            <li>Add milk gradually while stirring</li>
+                            <li>Cook on medium heat for 10 minutes</li>
+                            <li>Add mashed banana and groundnut powder</li>
+                            <li>Sweeten with honey and add cinnamon</li>
+                            <li>Serve hot</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-orange-50 p-4 rounded-lg">
+                        <h4 class="font-semibold mb-2">Nutrition per serving:</h4>
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <div class="text-center">
+                                <p class="font-semibold">380</p>
+                                <p class="text-xs">Calories</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">18g</p>
+                                <p class="text-xs">Protein</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">48g</p>
+                                <p class="text-xs">Carbs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 2 -->
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-fish text-3xl text-blue-500 mr-4"></i>
+                        <div>
+                            <h3 class="text-xl font-bold">Grilled Fish with Sweet Potato</h3>
+                            <p class="text-sm text-gray-600">Complete muscle-building meal</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Ingredients:</h4>
+                        <ul class="space-y-1 text-sm">
+                            <li>• 150g tilapia fillet</li>
+                            <li>• 1 large sweet potato</li>
+                            <li>• 2 cups mixed vegetables</li>
+                            <li>• 1 tbsp olive oil</li>
+                            <li>• Ginger, garlic, herbs</li>
+                            <li>• Lemon juice</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Instructions:</h4>
+                        <ol class="space-y-1 text-sm list-decimal list-inside">
+                            <li>Marinate fish with herbs and lemon (30 min)</li>
+                            <li>Boil sweet potato until tender</li>
+                            <li>Grill fish for 4-5 minutes each side</li>
+                            <li>Sauté vegetables with ginger and garlic</li>
+                            <li>Drizzle olive oil over sweet potato</li>
+                            <li>Serve with vegetables</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-semibold mb-2">Nutrition per serving:</h4>
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <div class="text-center">
+                                <p class="font-semibold">520</p>
+                                <p class="text-xs">Calories</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">35g</p>
+                                <p class="text-xs">Protein</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">42g</p>
+                                <p class="text-xs">Carbs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 3 -->
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-seedling text-3xl text-green-500 mr-4"></i>
+                        <div>
+                            <h3 class="text-xl font-bold">Protein-Rich Bean Stew</h3>
+                            <p class="text-sm text-gray-600">Traditional with a fitness twist</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Ingredients:</h4>
+                        <ul class="space-y-1 text-sm">
+                            <li>• 1 cup cooked beans</li>
+                            <li>• 1/2 cup lean ground beef</li>
+                            <li>• 2 medium tomatoes</li>
+                            <li>• 1 onion, chopped</li>
+                            <li>• 2 cups leafy greens</li>
+                            <li>• Spices and herbs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Instructions:</h4>
+                        <ol class="space-y-1 text-sm list-decimal list-inside">
+                            <li>Brown the ground beef in pot</li>
+                            <li>Add onions and cook until soft</li>
+                            <li>Add tomatoes and spices</li>
+                            <li>Add cooked beans and simmer</li>
+                            <li>Add leafy greens in last 5 minutes</li>
+                            <li>Adjust seasoning and serve</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <h4 class="font-semibold mb-2">Nutrition per serving:</h4>
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <div class="text-center">
+                                <p class="font-semibold">420</p>
+                                <p class="text-xs">Calories</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">28g</p>
+                                <p class="text-xs">Protein</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">35g</p>
+                                <p class="text-xs">Carbs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe 4 -->
+                <div class="bg-white p-8 rounded-lg card-shadow">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-leaf text-3xl text-purple-500 mr-4"></i>
+                        <div>
+                            <h3 class="text-xl font-bold">Avocado & Egg Power Bowl</h3>
+                            <p class="text-sm text-gray-600">Perfect post-workout meal</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Ingredients:</h4>
+                        <ul class="space-y-1 text-sm">
+                            <li>• 1 large avocado</li>
+                            <li>• 2 boiled eggs</li>
+                            <li>• 1/2 cup cooked quinoa</li>
+                            <li>• 1 cup mixed greens</li>
+                            <li>• 2 tbsp pumpkin seeds</li>
+                            <li>• Lemon vinaigrette</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-semibold mb-3">Instructions:</h4>
+                        <ol class="space-y-1 text-sm list-decimal list-inside">
+                            <li>Cook quinoa according to package directions</li>
+                            <li>Boil eggs for 7 minutes for soft yolk</li>
+                            <li>Slice avocado and arrange in bowl</li>
+                            <li>Add quinoa and mixed greens</li>
+                            <li>Top with halved eggs and seeds</li>
+                            <li>Drizzle with lemon vinaigrette</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-purple-50 p-4 rounded-lg">
+                        <h4 class="font-semibold mb-2">Nutrition per serving:</h4>
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <div class="text-center">
+                                <p class="font-semibold">480</p>
+                                <p class="text-xs">Calories</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">20g</p>
+                                <p class="text-xs">Protein</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="font-semibold">28g</p>
+                                <p class="text-xs">Carbs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Practical Tips Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Practical Tips & Common Mistakes</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Success Tips -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 text-green-700">Success Tips</h3>
+                    <div class="space-y-4">
+                        <div class="bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-utensils text-green-500 mr-2"></i>
+                                Meal Preparation
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Cook grains and proteins in bulk on Sundays</li>
+                                <li>• Pre-wash and chop vegetables</li>
+                                <li>• Use traditional clay pots for better flavor</li>
+                                <li>• Store foods properly to maintain freshness</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-shopping-cart text-blue-500 mr-2"></i>
+                                Smart Shopping
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Shop at local markets for fresh produce</li>
+                                <li>• Buy seasonal fruits and vegetables</li>
+                                <li>• Purchase proteins in bulk and freeze portions</li>
+                                <li>• Compare prices between different vendors</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-lg border-l-4 border-orange-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-clock text-orange-500 mr-2"></i>
+                                Timing Strategies
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Eat carbs around workouts for energy</li>
+                                <li>• Have protein within 2 hours post-workout</li>
+                                <li>• Don't skip breakfast - it kickstarts metabolism</li>
+                                <li>• Eat lighter dinners, especially if sedentary evening</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-purple-50 p-6 rounded-lg border-l-4 border-purple-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-users text-purple-500 mr-2"></i>
+                                Social Support
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Share healthy recipes with family</li>
+                                <li>• Cook together to make it enjoyable</li>
+                                <li>• Join community fitness groups</li>
+                                <li>• Celebrate small nutrition victories</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Common Mistakes -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 text-red-700">Common Mistakes to Avoid</h3>
+                    <div class="space-y-4">
+                        <div class="bg-red-50 p-6 rounded-lg border-l-4 border-red-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-exclamation-triangle text-red-500 mr-2"></i>
+                                Extreme Restrictions
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Avoiding entire food groups unnecessarily</li>
+                                <li>• Eating too few calories (under 1200)</li>
+                                <li>• Eliminating traditional foods completely</li>
+                                <li>• Setting unrealistic restrictions</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-balance-scale text-yellow-500 mr-2"></i>
+                                Portion Problems
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Underestimating portion sizes</li>
+                                <li>• Not measuring foods initially</li>
+                                <li>• Eating directly from packages</li>
+                                <li>• Ignoring liquid calories</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-lg border-l-4 border-orange-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-clock text-orange-500 mr-2"></i>
+                                Timing Errors
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Skipping meals then overeating later</li>
+                                <li>• Not eating before/after workouts</li>
+                                <li>• Late night eating habits</li>
+                                <li>• Inconsistent meal timing</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gray-500">
+                            <h4 class="font-semibold mb-2 flex items-center">
+                                <i class="fas fa-chart-line text-gray-500 mr-2"></i>
+                                Unrealistic Expectations
+                            </h4>
+                            <ul class="space-y-1 text-sm">
+                                <li>• Expecting immediate results</li>
+                                <li>• All-or-nothing mindset</li>
+                                <li>• Comparing to others' journeys</li>
+                                <li>• Not allowing for occasional indulgences</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Reference Guide -->
+            <div class="mt-12 bg-gradient-to-r from-orange-50 to-blue-50 p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-semibold mb-6 text-center">Quick Reference Guide</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <i class="fas fa-hand-paper text-3xl text-orange-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Portion Sizes</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>Protein: Palm size</li>
+                            <li>Carbs: Cupped hand</li>
+                            <li>Fats: Thumb size</li>
+                            <li>Vegetables: Full fist</li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-tachometer-alt text-3xl text-blue-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Progress Indicators</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>Energy levels</li>
+                            <li>Sleep quality</li>
+                            <li>Workout performance</li>
+                            <li>Body composition</li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-calendar-check text-3xl text-green-500 mb-3"></i>
+                        <h4 class="font-semibold mb-2">Weekly Checks</h4>
+                        <ul class="text-sm space-y-1">
+                            <li>Meal prep success</li>
+                            <li>Hydration habits</li>
+                            <li>Supplement consistency</li>
+                            <li>Goal alignment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reference Tables -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Nutritional Reference Tables</h2>
+            
+            <!-- Macronutrient Table -->
+            <div class="bg-white p-8 rounded-lg card-shadow mb-8">
+                <h3 class="text-2xl font-semibold mb-6">Macronutrient Content (per 100g)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="text-left p-3 font-semibold">Food Item</th>
+                                <th class="text-center p-3 font-semibold">Calories</th>
+                                <th class="text-center p-3 font-semibold">Protein (g)</th>
+                                <th class="text-center p-3 font-semibold">Carbs (g)</th>
+                                <th class="text-center p-3 font-semibold">Fat (g)</th>
+                                <th class="text-center p-3 font-semibold">Fiber (g)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Sweet Potato</td>
+                                <td class="text-center p-3">86</td>
+                                <td class="text-center p-3">1.6</td>
+                                <td class="text-center p-3">20.1</td>
+                                <td class="text-center p-3">0.1</td>
+                                <td class="text-center p-3">3.0</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Red Beans</td>
+                                <td class="text-center p-3">333</td>
+                                <td class="text-center p-3">23.6</td>
+                                <td class="text-center p-3">60.0</td>
+                                <td class="text-center p-3">1.1</td>
+                                <td class="text-center p-3">15.2</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Tilapia Fish</td>
+                                <td class="text-center p-3">128</td>
+                                <td class="text-center p-3">26.2</td>
+                                <td class="text-center p-3">0.0</td>
+                                <td class="text-center p-3">2.7</td>
+                                <td class="text-center p-3">0.0</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Chicken Breast</td>
+                                <td class="text-center p-3">165</td>
+                                <td class="text-center p-3">31.0</td>
+                                <td class="text-center p-3">0.0</td>
+                                <td class="text-center p-3">3.6</td>
+                                <td class="text-center p-3">0.0</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Avocado</td>
+                                <td class="text-center p-3">160</td>
+                                <td class="text-center p-3">2.0</td>
+                                <td class="text-center p-3">8.5</td>
+                                <td class="text-center p-3">14.7</td>
+                                <td class="text-center p-3">6.7</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Brown Rice</td>
+                                <td class="text-center p-3">111</td>
+                                <td class="text-center p-3">2.6</td>
+                                <td class="text-center p-3">23.0</td>
+                                <td class="text-center p-3">0.9</td>
+                                <td class="text-center p-3">1.8</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Groundnuts</td>
+                                <td class="text-center p-3">567</td>
+                                <td class="text-center p-3">25.8</td>
+                                <td class="text-center p-3">16.1</td>
+                                <td class="text-center p-3">49.2</td>
+                                <td class="text-center p-3">8.5</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Banana</td>
+                                <td class="text-center p-3">89</td>
+                                <td class="text-center p-3">1.1</td>
+                                <td class="text-center p-3">22.8</td>
+                                <td class="text-center p-3">0.3</td>
+                                <td class="text-center p-3">2.6</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3 font-semibold">Spinach</td>
+                                <td class="text-center p-3">23</td>
+                                <td class="text-center p-3">2.9</td>
+                                <td class="text-center p-3">3.6</td>
+                                <td class="text-center p-3">0.4</td>
+                                <td class="text-center p-3">2.2</td>
+                            </tr>
+                            <tr class="border-b bg-gray-25">
+                                <td class="p-3 font-semibold">Eggs</td>
+                                <td class="text-center p-3">155</td>
+                                <td class="text-center p-3">13.0</td>
+                                <td class="text-center p-3">1.1</td>
+                                <td class="text-center p-3">11.0</td>
+                                <td class="text-center p-3">0.0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Micronutrient Table -->
+            <div class="bg-white p-8 rounded-lg card-shadow mb-8">
+                <h3 class="text-2xl font-semibold mb-6">Key Micronutrients in Rwandan Foods</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-4 text-orange-600">Vitamin Rich Foods</h4>
+                        <div class="space-y-3">
+                            <div class="bg-orange-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Vitamin A</h5>
+                                <p class="text-sm">Sweet potatoes, carrots, leafy greens, mangoes</p>
+                            </div>
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Vitamin C</h5>
+                                <p class="text-sm">Tomatoes, citrus fruits, peppers, guavas</p>
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Vitamin K</h5>
+                                <p class="text-sm">Spinach, cabbage, leafy greens</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">B Vitamins</h5>
+                                <p class="text-sm">Beans, fish, chicken, whole grains</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4 text-blue-600">Mineral Rich Foods</h4>
+                        <div class="space-y-3">
+                            <div class="bg-red-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Iron</h5>
+                                <p class="text-sm">Red meat, beans, spinach, pumpkin seeds</p>
+                            </div>
+                            <div class="bg-purple-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Calcium</h5>
+                                <p class="text-sm">Milk, leafy greens, sesame seeds</p>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Zinc</h5>
+                                <p class="text-sm">Meat, nuts, seeds, beans</p>
+                            </div>
+                            <div class="bg-pink-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">Magnesium</h5>
+                                <p class="text-sm">Nuts, seeds, whole grains, leafy greens</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Chart -->
+            <div class="bg-white p-8 rounded-lg card-shadow">
+                <h3 class="text-2xl font-semibold mb-6">Useful Conversions & Measurements</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-4 text-green-600">Weight Conversions</h4>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span>1 kg</span>
+                                <span>1000g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 pound</span>
+                                <span>454g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 cup rice (dry)</span>
+                                <span>185g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 cup beans (dry)</span>
+                                <span>200g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 medium egg</span>
+                                <span>50g</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4 text-blue-600">Volume Conversions</h4>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span>1 liter</span>
+                                <span>1000ml</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 cup</span>
+                                <span>250ml</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 tablespoon</span>
+                                <span>15ml</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 teaspoon</span>
+                                <span>5ml</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 glass water</span>
+                                <span>250ml</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4 text-orange-600">Cooking Equivalents</h4>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span>1 cup rice (dry)</span>
+                                <span>3 cups cooked</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 cup beans (dry)</span>
+                                <span>2.5 cups cooked</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 medium banana</span>
+                                <span>100g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 medium avocado</span>
+                                <span>150g</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>1 palm protein</span>
+                                <span>100-120g</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="bg-white py-16">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-4xl font-bold mb-12 section-header">Frequently Asked Questions</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-blue-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        Can I build muscle eating only traditional Rwandan foods?
+                    </h3>
+                    <p class="text-gray-700">
+                        Absolutely! Traditional Rwandan foods provide excellent nutrition for muscle building. Beans, fish, chicken, eggs, and dairy products are all complete protein sources. Combine these with nutrient-dense carbohydrates like sweet potatoes and rice, plus healthy fats from avocados and nuts, and you have everything needed for muscle growth.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-green-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        How much should I eat if I'm training 5 times per week?
+                    </h3>
+                    <p class="text-gray-700">
+                        For 5 training sessions per week, you'll need 2,200-2,800 calories depending on your size and goals. Aim for 1.6-2.2g protein per kg body weight, time your carbohydrates around workouts, and don't forget to increase your water intake to 3-4 liters daily. Listen to your body and adjust based on energy levels and recovery.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-orange-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        Is it expensive to eat healthy in Rwanda?
+                    </h3>
+                    <p class="text-gray-700">
+                        Not at all! Rwanda's agricultural abundance makes healthy eating affordable. Focus on seasonal produce, buy in bulk from local markets, and emphasize staples like beans, sweet potatoes, and seasonal fruits. A nutritious diet can cost as little as 500-1000 RWF per day when planned well.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-purple-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        What should I eat before and after workouts?
+                    </h3>
+                    <p class="text-gray-700">
+                        <strong>Pre-workout (30-60 minutes before):</strong> Banana with small amount of nuts, or sweet potato. <strong>Post-workout (within 30 minutes):</strong> Protein + carbs like chicken with rice, or eggs with sweet potato. This timing optimizes energy for training and recovery afterward.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-red-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        Can I lose weight while still eating ugali and rice?
+                    </h3>
+                    <p class="text-gray-700">
+                        Yes! Weight loss is about calorie balance, not eliminating specific foods. You can include ugali and rice in moderate portions while maintaining a calorie deficit. Focus on portion control, add plenty of vegetables, and ensure adequate protein. The key is total daily calories, not individual food restrictions.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-teal-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        How do I get enough protein without expensive supplements?
+                    </h3>
+                    <p class="text-gray-700">
+                        Rwanda offers many affordable protein sources: beans (cheapest), eggs, fish, chicken, milk, and groundnuts. A combination of 1 cup cooked beans + 2 eggs + 100g fish provides about 50g protein for under 10,000 RWF. Supplements aren't necessary with proper food planning.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-indigo-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        What if I don't have time to cook elaborate meals?
+                    </h3>
+                    <p class="text-gray-700">
+                        Keep it simple! Batch cook grains and proteins on weekends. Quick meals include: boiled eggs + banana, canned fish + sweet potato, or bean stew + rice. These take 10-15 minutes to prepare and provide complete nutrition. Focus on simple, nutritious combinations rather than complex recipes.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-pink-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        How much water should I drink daily?
+                    </h3>
+                    <p class="text-gray-700">
+                        Aim for 35-40ml per kg body weight daily, plus extra for exercise and hot weather. For a 70kg person, that's about 2.5-3 liters daily, increasing to 3.5-4 liters on training days. Start each day with 2 glasses of water and sip regularly throughout the day rather than drinking large amounts at once.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-yellow-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        Should I take vitamins and supplements?
+                    </h3>
+                    <p class="text-gray-700">
+                        Focus on whole foods first. However, Vitamin D supplementation might be beneficial if you have limited sun exposure. If your diet lacks variety, a basic multivitamin can provide insurance. For active individuals, creatine (5g daily) is the most researched and effective supplement for strength training.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg card-shadow">
+                    <h3 class="text-lg font-semibold mb-3 text-gray-700 flex items-center">
+                        <i class="fas fa-question-circle mr-2"></i>
+                        How do I know if my nutrition plan is working?
+                    </h3>
+                    <p class="text-gray-700">
+                        Track energy levels, sleep quality, workout performance, and body composition changes. You should feel energetic, recover well between workouts, and see gradual progress toward your goals. Take body measurements and photos monthly rather than weighing daily. Consistency over 4-6 weeks will show clear results.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="gradient-bg py-12 text-white text-center">
+        <div class="max-w-4xl mx-auto px-8">
+            <div class="mb-6">
+                <div class="w-20 h-20 mx-auto bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-dumbbell text-2xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">FITNESS30 RWANDA</h3>
+                <p class="text-lg opacity-90">Your Complete Nutrition Guide</p>
+            </div>
+            
+            <div class="border-t border-white border-opacity-20 pt-6">
+                <p class="text-sm opacity-75 mb-2">
+                    This guide is your companion to achieving optimal health and fitness through proper nutrition.
+                </p>
+                <p class="text-xs opacity-60">
+                    Remember: Consistency beats perfection. Start where you are, use what you have, do what you can.
+                </p>
+            </div>
+            
+            <div class="mt-8 flex justify-center space-x-6">
+                <div class="text-center">
+                    <i class="fas fa-heart text-xl mb-2"></i>
+                    <p class="text-xs">Health</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-chart-line text-xl mb-2"></i>
+                    <p class="text-xs">Progress</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-users text-xl mb-2"></i>
+                    <p class="text-xs">Community</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-trophy text-xl mb-2"></i>
+                    <p class="text-xs">Success</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Chart.js configurations for meal plan visualizations
+        
+        // Weight Loss Chart
+        const weightLossCtx = document.getElementById('weightLossChart').getContext('2d');
+        new Chart(weightLossCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Protein (30%)', 'Carbohydrates (40%)', 'Fats (30%)'],
+                datasets: [{
+                    data: [30, 40, 30],
+                    backgroundColor: ['#3b82f6', '#f97316', '#10b981'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Muscle Gain Chart
+        const muscleGainCtx = document.getElementById('muscleGainChart').getContext('2d');
+        new Chart(muscleGainCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Protein (30%)', 'Carbohydrates (50%)', 'Fats (20%)'],
+                datasets: [{
+                    data: [30, 50, 20],
+                    backgroundColor: ['#3b82f6', '#f97316', '#10b981'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Maintenance Chart
+        const maintenanceCtx = document.getElementById('maintenanceChart').getContext('2d');
+        new Chart(maintenanceCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Protein (30%)', 'Carbohydrates (45%)', 'Fats (25%)'],
+                datasets: [{
+                    data: [30, 45, 25],
+                    backgroundColor: ['#3b82f6', '#f97316', '#10b981'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Print optimization
+        window.addEventListener('beforeprint', function() {
+            document.body.style.fontSize = '12px';
+        });
+
+        window.addEventListener('afterprint', function() {
+            document.body.style.fontSize = '';
+        });
+    </script>
+</body>
+</html>
